@@ -1,0 +1,16 @@
+{
+  "name": "product-crud-api",
+  "version": "1.0.0",
+  "description": "A RESTful Product CRUD API built with Express.js and in-memory storage.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["express", "rest-api", "crud", "products"],
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
